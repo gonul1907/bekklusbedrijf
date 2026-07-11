@@ -129,15 +129,15 @@ export const REVIEWS: Review[] = [
 ]
 
 export const PROJECTS: Project[] = [
-  { id: '1', title: 'Luxe Badkamer Rotterdam',         category: 'Badkamer',  image: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=700&q=80', description: 'Complete badkamerrenovatie met inloopdouche en vrijstaand bad',       location: 'Rotterdam'              },
-  { id: '2', title: 'Moderne Badkamer Schiedam',        category: 'Badkamer',  image: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=700&q=80', description: 'Strakke badkamer met regendouche en dubbele wastafel',              location: 'Schiedam'               },
+  { id: '1', title: 'Luxe Badkamer Rotterdam',         category: 'Badkamer',  image: '/media/project-badkamer-vrijstaand-bad.jpg', description: 'Complete badkamerrenovatie met inloopdouche en vrijstaand bad',       location: 'Rotterdam'              },
+  { id: '2', title: 'Moderne Badkamer Schiedam',        category: 'Badkamer',  image: '/media/project-badkamer-modern.jpg',         description: 'Strakke badkamer met regendouche en dubbele wastafel',              location: 'Schiedam'               },
   { id: '3', title: 'Keukenrenovatie Den Haag',         category: 'Keuken',    image: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?w=700&q=80', description: 'Complete keukenrenovatie met eiland en nieuwe apparatuur',          location: 'Den Haag'               },
-  { id: '4', title: 'Stucwerk Woonkamer Delft',         category: 'Stucwerk',  image: 'https://images.unsplash.com/photo-1503455637927-730bce583c0a?w=700&q=80', description: 'Volledig stucwerk van woonkamer en hal in nieuw appartement',       location: 'Delft'                  },
-  { id: '5', title: 'Tegelwerk Badkamer Vlaardingen',   category: 'Tegelwerk', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80', description: 'Groot formaat tegels in badkamer en gastentoilet',                  location: 'Vlaardingen'            },
-  { id: '6', title: 'Woningrenovatie Capelle',          category: 'Renovatie', image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=80', description: 'Volledige renovatie: badkamer, keuken en woonkamer',                 location: 'Capelle aan den IJssel' },
-  { id: '7', title: 'Badkamer Spijkenisse',             category: 'Badkamer',  image: 'https://images.unsplash.com/photo-1620626011761-996317702519?w=700&q=80', description: 'Klassieke badkamer met bad en aparte douche',                      location: 'Spijkenisse'            },
-  { id: '8', title: 'Vloertegels Maassluis',            category: 'Tegelwerk', image: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=700&q=80', description: 'Grote vloertegels in woonkamer en open keuken',                    location: 'Maassluis'              },
-  { id: '9', title: 'Verbouwing Barendrecht',           category: 'Renovatie', image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=80', description: 'Binnenverbouwing met nieuwe indeling begane grond',                 location: 'Barendrecht'            },
+  { id: '4', title: 'Stucwerk Woonkamer Delft',         category: 'Stucwerk',  image: '/media/project-woonkamer-renovatie.jpg',     description: 'Volledig stucwerk van woonkamer en hal in nieuw appartement',       location: 'Delft'                  },
+  { id: '5', title: 'Tegelwerk Badkamer Vlaardingen',   category: 'Tegelwerk', image: '/media/project-badkamer-luxe-toilet.jpg',    description: 'Groot formaat tegels in badkamer en gastentoilet',                  location: 'Vlaardingen'            },
+  { id: '6', title: 'Woningrenovatie Capelle',          category: 'Renovatie', image: '/media/project-badkamer-douche-goud.jpg',    description: 'Volledige renovatie: badkamer, keuken en woonkamer',                 location: 'Capelle aan den IJssel' },
+  { id: '7', title: 'Badkamer Spijkenisse',             category: 'Badkamer',  image: '/media/project-badkamer-marmer.jpg',         description: 'Luxe badkamer met marmeren wastafel en gouden details',             location: 'Spijkenisse'            },
+  { id: '8', title: 'Badkamer Maassluis',               category: 'Badkamer',  image: '/media/project-badkamer-wastafel.jpg',       description: 'Moderne badkamer met marmeren wastafel en ronde spiegel',           location: 'Maassluis'              },
+  { id: '9', title: 'Renovatie Barendrecht',            category: 'Renovatie', image: '/media/project-badkamer-regendouche.jpg',    description: 'Complete renovatie met luxe regendouche en gouden kranen',          location: 'Barendrecht'            },
 ]
 
 export const FAQ_ITEMS: FAQItem[] = [

@@ -103,7 +103,6 @@ export default function ProjectenPage() {
 
                 {/* Info */}
                 <div className="absolute bottom-0 left-0 right-0 p-5">
-                  <h3 className="text-white font-bold leading-snug">{project.title}</h3>
                   <p className="text-white/70 text-xs mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     {project.description}
                   </p>
@@ -121,6 +120,54 @@ export default function ProjectenPage() {
               Geen projecten gevonden in deze categorie.
             </div>
           )}
+        </div>
+      </section>
+
+      {/* ── Video's ─────────────────────────────────────────────────── */}
+      <section className="section-padding bg-white">
+        <div className="container-custom">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="mb-10"
+          >
+            <span className="text-gold-500 text-xs font-bold uppercase tracking-widest">Bekijk ons werk</span>
+            <h2 className="text-2xl sm:text-3xl font-black text-navy-900 mt-2">
+              Video&apos;s van onze <span className="text-gradient-gold">Renovaties</span>
+            </h2>
+            <p className="text-navy-900/60 mt-3 max-w-xl">
+              Zie hoe wij een volledige badkamerrenovatie uitvoeren – van begin tot het prachtige eindresultaat.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {[
+              { src: '/media/video-badkamer.mp4', label: 'Badkamerrenovatie' },
+              { src: '/media/video-renovatie.mp4', label: 'Renovatieproject' },
+            ].map((video, i) => (
+              <motion.div
+                key={video.src}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.1 }}
+                className="rounded-2xl overflow-hidden shadow-card bg-navy-900"
+              >
+                <video
+                  src={video.src}
+                  controls
+                  playsInline
+                  className="w-full aspect-video object-cover"
+                  preload="metadata"
+                />
+                <div className="px-4 py-3">
+                  <span className="text-gold-400 text-xs font-bold uppercase tracking-widest">{video.label}</span>
+                </div>
+              </motion.div>
+            ))}
+          </div>
         </div>
       </section>
 
