@@ -1,5 +1,5 @@
 {
-  "/over-ons/page": "app/over-ons/page.js",
   "/page": "app/page.js",
-  "/contact/page": "app/contact/page.js"
+  "/contact/page": "app/contact/page.js",
+  "/over-ons/page": "app/over-ons/page.js"
 }

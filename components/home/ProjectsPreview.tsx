@@ -85,7 +85,6 @@ export default function ProjectsPreview() {
 
               {/* Info on hover */}
               <div className="absolute bottom-0 left-0 right-0 p-5 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-                <h3 className="text-white font-bold text-base leading-snug mb-1">{project.title}</h3>
                 <p className="text-white/80 text-xs mb-2">{project.description}</p>
                 <div className="flex items-center gap-1 text-gold-300 text-xs">
                   <MapPin className="w-3 h-3" />
